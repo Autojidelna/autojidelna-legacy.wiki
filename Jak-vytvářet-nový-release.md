@@ -1,5 +1,13 @@
+# Nový release
+1. upravit 2 řádky android/app/build.gradle:
+```
+        versionCode 156
+        versionName '1.2.0'
+```
+2. kompilovat 4 apks
+3. vytvořit samotný release podle předlohy:
 # Předloha
-
+```
 Krátký popis
 
 Podporované jídelny:
@@ -18,3 +26,4 @@ Nyní můžete používat aplikaci autojídelny
 Při instalaci může vyskočit tento dialog:
 ![autojidelna play protect popup](https://github.com/tpkowastaken/autojidelna/assets/85837981/bd54d0de-d517-4669-934d-92071d76c69b)
 Nemusíte se ničeho bát, ten vás pouze upozorňuje, že vývojář (já) není rozpoznán obchodem google play. Pro pokračování stačí kliknout na "install anyway". Pokud si stále nejste jistí můžete si přečíst zdrojový kód nebo se podívat na report virus total (je potřeba nový link pro release)
+```
