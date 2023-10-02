@@ -4,7 +4,12 @@
         versionCode 156
         versionName '1.2.0'
 ```
-2. kompilovat 4 apks
+2. kompilovat a nahrát 4 apks
+3. nahrát ```release-notes.md``` příklad:
+```
+* Přidána statistika, kolikrát uživatel objednal jídlo
+* Opraven problém s aktualizací apk
+```
 3. vytvořit samotný release podle předlohy:
 # Předloha
 ```
