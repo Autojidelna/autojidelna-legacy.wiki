@@ -5,6 +5,10 @@
         versionName '1.2.0'
 ```
 2. kompilovat a nahrát 4 apks
+```
+flutter build apk
+flutter build apk --split-per-abi
+```
 3. nahrát ```release-notes.md``` příklad:
 ```
 * Přidána statistika, kolikrát uživatel objednal jídlo
