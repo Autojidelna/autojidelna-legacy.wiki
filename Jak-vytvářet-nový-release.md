@@ -30,9 +30,4 @@ trebesin.cz -> jidelna.trebesin.cz
 4. Pokud vyskočí play protect klikněte na "install anyway" nebo "i přesto nainstalovat"
 
 Nyní můžete používat aplikaci autojídelny
-
-# Ochrana Play Protect
-Při instalaci může vyskočit tento dialog:
-![autojidelna play protect popup](https://github.com/tpkowastaken/autojidelna/assets/85837981/bd54d0de-d517-4669-934d-92071d76c69b)
-Nemusíte se ničeho bát, ten vás pouze upozorňuje, že vývojář (já) není rozpoznán obchodem google play. Pro pokračování stačí kliknout na "install anyway". Pokud si stále nejste jistí můžete si přečíst zdrojový kód nebo se podívat na report virus total (je potřeba nový link pro release)
 ```
