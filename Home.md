@@ -1,1 +1,1 @@
-Welcome to the autojidelna wiki!
+Zde časem třeba bude jak používat autojídelnu 👍
