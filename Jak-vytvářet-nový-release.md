@@ -6,8 +6,7 @@
 ```
 2. kompilovat a nahrát 4 apks
 ```
-flutter build apk
-flutter build apk --split-per-abi
+flutter build apk;flutter build apk --split-per-abi
 ```
 3. nahrát ```release-notes.md``` příklad:
 ```
