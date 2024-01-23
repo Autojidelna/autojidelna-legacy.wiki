@@ -8,25 +8,28 @@
 ```
 flutter build apk;flutter build apk --split-per-abi
 ```
-3. nahrát ```release-notes.md``` příklad:
+3. upravit changelog.md:
 ```
 * Přidána statistika, kolikrát uživatel objednal jídlo
 * Opraven problém s aktualizací apk
 ```
-3. vytvořit samotný release podle předlohy:
+4. vytvořit samotný release podle předlohy:
 # Předloha
 ```
-Krátký popis
+Malinkaté opravy chyb a quality-of-life improvements...
 
 Podporované jídelny:
 škola/instituce -> jídelna
 trebesin.cz -> jidelna.trebesin.cz
+zs-mat5.cz -> obedy.zs-mat5.cz
 
 # Instalace
-1. Stáhněte si soubor apk (je potřeba nový link)
+1. Stáhněte si [soubor apk](https://github.com/tpkowastaken/autojidelna/releases/download/v1.2.8/autojidelna.apk)
 2. Otevřete tento soubor
-3. Zvolte nainstalovat
-4. Pokud vyskočí play protect klikněte na "install anyway" nebo "i přesto nainstalovat"
+3. Poprvé vám může vyskočit, abyste povolili "instalování z cízích zdrojů" pro aplikaci, ze které otevíráte .apk
+4. Zvolte nainstalovat
 
-Nyní můžete používat aplikaci autojídelny
+Nyní můžete používat aplikaci autojídelny 🎉
+
+[![](https://tomprotiva.com/resources/external/pngs/download_button_cut.png)](https://github.com/tpkowastaken/autojidelna/releases/download/v1.2.8/autojidelna.apk)
 ```
